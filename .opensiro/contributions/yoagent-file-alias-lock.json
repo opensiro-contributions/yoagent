@@ -1,0 +1,22 @@
+{
+  "schema_version": 1,
+  "id": "yoagent-file-alias-lock",
+  "original_repository": "yologdev/yoagent",
+  "legacy_sources": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/data/assessment-candidate-batches/2026-11-10-24.json",
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/yoagent-file-alias-s2/CONTRIBUTION_HANDOFF.md"
+  ],
+  "title": "Serialize hard-link file tools across atomic replacement",
+  "work_state": "DELIVERED",
+  "next_action": "No further work while owner_control=PAUSE; third-party publication and maintenance remain separately gated",
+  "source_revision": "f1495e7f5746445a269ec6a9d14fa8ac346b359d",
+  "native_evidence": [
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/yoagent-file-alias-s2/native-fix-v2.patch",
+    "https://github.com/opensiro/upstream-old/blob/5e641ec9401b40800080791b2e490491522b1734/pilots/yoagent-file-alias-s2/CONTRIBUTION_HANDOFF.md"
+  ],
+  "work_branches": [],
+  "external_prs": [
+    "https://github.com/yologdev/yoagent/pull/450"
+  ],
+  "last_event_id": null
+}
